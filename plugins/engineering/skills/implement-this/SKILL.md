@@ -1,6 +1,6 @@
 ---
 name: implement-this
-description: Implement a specified task end-to-end in a git worktree: read it, surface real unclarities, investigate, plan, gate that it is still one implementable unit, implement, self-review, verify, open a PR, and drive that PR to merge-ready. Use when the user asks to implement a ticket, issue, task, feature, or vertical slice — including a tracker URL or id (any tracker), a pasted brief, or "implement this." Do not use for review-only, investigation-only, or autopilot-only requests.
+description: "Implement a specified task end-to-end in a git worktree: read it, surface real unclarities, investigate, plan, gate that it is still one implementable unit, implement, self-review, verify, open a PR, and drive that PR to merge-ready. Use when the user asks to implement a ticket, issue, task, feature, or vertical slice — including a tracker URL or id (any tracker), a pasted brief, or \"implement this.\" Do not use for review-only, investigation-only, or autopilot-only requests."
 ---
 
 # Implement this
