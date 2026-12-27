@@ -104,7 +104,6 @@ description: <What this spec defines, in <=25 words. It is the text the spec ind
   built from, so it must let a reader rule the spec in or out without opening it.
   A ceiling, not a target; follow the local schema if it sets its own.>
 tags: [spec, <topic tags per local schema>]
-timestamp: <YYYY-MM-DD>
 ---
 
 # NNNN. <Title>
@@ -137,6 +136,9 @@ Unresolved decisions. Promote the significant ones to an ADR rather than settlin
 ## Related
 Concepts and ADRs this spec touches, as plain Markdown links.
 ```
+
+In a bundle that declares `okf_version: "0.1"`, also add `timestamp: <YYYY-MM-DD>`; later versions
+dropped it.
 
 In **plain (non-OKF) mode**, drop the frontmatter and `>` lead line; keep the sections.
 
